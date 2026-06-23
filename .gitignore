@@ -1,0 +1,60 @@
+# Local secrets and environment variables
+.env
+.env.*
+*.env
+*.env.*
+!.env.example
+!.env.sample
+
+# Private keys, certificates, and credentials
+*.key
+*.pem
+*.p8
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+*_rsa
+*_dsa
+*_ecdsa
+*_ed25519
+*private-key*
+*private_key*
+*secret*
+*secrets*
+*credential*
+*credentials*
+*token*
+*tokens*
+service-account*.json
+*service_account*.json
+google-credentials*.json
+firebase-adminsdk*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/

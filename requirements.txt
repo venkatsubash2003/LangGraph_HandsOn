@@ -1,0 +1,6 @@
+langgraph
+python-dotenv
+notebook
+langchain
+langchain-google-genai
+langsmith
